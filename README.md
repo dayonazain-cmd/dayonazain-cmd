@@ -1,23 +1,19 @@
 <div align="center">
 
-<br/>
-
 # Muhammad Zain
 
 **Full Stack Developer · Data Science & AI Engineering**
 
-<a href="https://github.com/dayonazain-cmd">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Building+End-to-End+Machine+Learning+Pipelines;Natural+Language+Processing+%26+Explainable+AI;Quantitative+Time-Series+%26+Portfolio+Analytics;Production-Ready+Web+Applications" alt="Typing SVG" />
-</a>
+<sub>Building end-to-end machine learning pipelines · Natural language processing and explainable AI · Quantitative time-series analytics · Production-ready web applications</sub>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dayonazain-cmd&label=PROFILE+VIEWS&color=059669&style=flat-square)
-![Focus](https://img.shields.io/badge/FOCUS-DATA%20SCIENCE%20%26%20WEB-059669?style=flat-square)
-![Location](https://img.shields.io/badge/BASED%20IN-INDONESIA-0D1117?style=flat-square&labelColor=059669)
-![Availability](https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-0D1117?style=flat-square&labelColor=059669)
+![Focus](https://img.shields.io/badge/FOCUS-DATA%20SCIENCE%20%26%20WEB-059669?style=flat-square&labelColor=0D1117)
+![Location](https://img.shields.io/badge/BASED%20IN-INDONESIA-059669?style=flat-square&labelColor=0D1117)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-059669?style=flat-square&labelColor=0D1117)
+![Followers](https://img.shields.io/github/followers/dayonazain-cmd?style=flat-square&color=059669&labelColor=0D1117)
 
-<br/><br/>
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammadzain-ai-ds-wd)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zen.datasc)
@@ -31,16 +27,18 @@
 
 ## About Me
 
-I engineer solutions across the entire data product lifecycle — transforming raw, unstructured datasets into calibrated models and production-ready web platforms. My work bridges **statistical rigor** and **software engineering**: predictive models only create real impact when they are transparent, reproducible, and deployed for end users.
+> Predictive models only create real impact when they are transparent, reproducible, and deployed for end users.
+
+I engineer solutions across the **entire data product lifecycle**, turning raw, unstructured datasets into calibrated models and production-ready web platforms. My work bridges **statistical rigor** and **software engineering**.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Core Focus</h3>
       <ul>
-        <li><b>Applied NLP & Explainable AI:</b> Aspect-based sentiment modeling, feature attribution, and leakage-free validation.</li>
-        <li><b>Quantitative & Time-Series Modeling:</b> Volatility forecasting (GARCH), SARIMA, and portfolio optimization.</li>
-        <li><b>Full-Stack ML Deployment:</b> Containerized REST APIs with FastAPI, Docker, and interactive web dashboards.</li>
+        <li><b>Applied NLP & Explainable AI</b><br/><sub>Aspect-based sentiment modeling, feature attribution, leakage-free validation</sub></li>
+        <li><b>Quantitative & Time-Series Modeling</b><br/><sub>Volatility forecasting (GARCH), SARIMA, portfolio optimization</sub></li>
+        <li><b>Full-Stack ML Deployment</b><br/><sub>Containerized REST APIs (FastAPI + Docker), interactive web dashboards</sub></li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -48,7 +46,7 @@ I engineer solutions across the entire data product lifecycle — transforming r
       <ul>
         <li><b>Role:</b> Full Stack Developer & Data Science Student</li>
         <li><b>Building:</b> End-to-end ML pipelines & cloud web observatories</li>
-        <li><b>Exploring:</b> Advanced ML architectures, C++ systems, and MLOps</li>
+        <li><b>Exploring:</b> Advanced ML architectures, C++ systems, MLOps</li>
         <li><b>Reading:</b> <i>Designing Data-Intensive Applications</i></li>
       </ul>
     </td>
@@ -57,7 +55,7 @@ I engineer solutions across the entire data product lifecycle — transforming r
 
 ---
 
-## Tech Stack & Engineering Ecosystem
+## Tech Stack
 
 <div align="center">
 
@@ -75,43 +73,83 @@ I engineer solutions across the entire data product lifecycle — transforming r
 
 ## Featured Projects
 
-### 01. [Javan Rhino Sentiment Observatory](https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory)
-> End-to-end Conservation NLP & Explainable AI platform transforming unstructured public discourse on Ujung Kulon National Park into auditable policy intelligence.
-- **Architecture & Highlights:** Aspect-Based Sentiment Analysis (ABSA), token-level XAI feature attribution, leakage-free Nested Cross-Validation benchmarks, and automated test coverage.
-- **Stack:** `Python` `FastAPI` `Scikit-Learn` `Docker` `HTML5/CSS3/JS`
-- **Deployment:** **[Launch Live Observatory](https://javan-rhino-sentiment-observatory.onrender.com)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory">Javan Rhino Sentiment Observatory</a></h3>
+      <p><i>End-to-end Conservation NLP & Explainable AI platform that turns unstructured public discourse on Ujung Kulon National Park into auditable policy intelligence.</i></p>
+      <ul>
+        <li>Aspect-Based Sentiment Analysis (ABSA)</li>
+        <li>Token-level XAI feature attribution</li>
+        <li>Leakage-free Nested Cross-Validation benchmarks</li>
+        <li>Automated test coverage</li>
+      </ul>
+      <p><code>Python</code> <code>FastAPI</code> <code>Scikit-Learn</code> <code>Docker</code> <code>HTML5/CSS3/JS</code></p>
+      <p>
+        <a href="https://javan-rhino-sentiment-observatory.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-059669?style=for-the-badge" alt="Live Demo" /></a>
+        <a href="https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory"><img src="https://img.shields.io/badge/SOURCE%20CODE-0D1117?style=for-the-badge&logo=github" alt="Source" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dayonazain-cmd/indonesia-financial-timeseries">Indonesia Multi-Asset Market Analytics</a></h3>
+      <p><i>Quantitative financial research and interactive analytics suite covering Indonesian and global multi-asset markets (2010-2026).</i></p>
+      <ul>
+        <li>Automated data auditing</li>
+        <li>XGBoost directional classification</li>
+        <li>GARCH volatility modeling</li>
+        <li>Markowitz Mean-Variance portfolio optimization</li>
+      </ul>
+      <p><code>Python</code> <code>XGBoost</code> <code>Statsmodels</code> <code>Plotly</code> <code>Streamlit</code></p>
+      <p>
+        <a href="https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app"><img src="https://img.shields.io/badge/LIVE%20DASHBOARD-059669?style=for-the-badge" alt="Live Dashboard" /></a>
+        <a href="https://github.com/dayonazain-cmd/indonesia-financial-timeseries"><img src="https://img.shields.io/badge/SOURCE%20CODE-0D1117?style=for-the-badge&logo=github" alt="Source" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/dayonazain-cmd/cpp-fundamentals">C++ Fundamentals & Systems Curriculum</a></h3>
+      <p><i>Structured C++ engineering repository spanning core memory management, pointers, OOP, the Standard Template Library (STL), and modular mini-projects across 14 documented modules.</i></p>
+      <p><code>C++</code> <code>Git</code></p>
+    </td>
+  </tr>
+</table>
 
-### 02. [Indonesia Multi-Asset Market Analytics](https://github.com/dayonazain-cmd/indonesia-financial-timeseries)
-> Quantitative financial research and interactive analytics suite covering Indonesian and global multi-asset markets (2010–2026).
-- **Architecture & Highlights:** Automated data auditing, XGBoost directional classification, GARCH volatility modeling, and Markowitz Mean-Variance Portfolio Optimization.
-- **Stack:** `Python` `XGBoost` `Statsmodels` `Plotly` `Streamlit`
-- **Deployment:** **[Launch Live Dashboard](https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app)**
-
-### 03. [C++ Fundamentals & Systems Curriculum](https://github.com/dayonazain-cmd/cpp-fundamentals)
-> Structured C++ engineering repository spanning core memory management, pointers, OOP, Standard Template Library (STL), and modular mini-projects across 14 documented modules.
-- **Stack:** `C++` `Git`
-
-### 04. [Additional Applied Research & Modeling](https://github.com/dayonazain-cmd?tab=repositories)
-- **[SARIMA Passenger Volume Forecasting](https://github.com/dayonazain-cmd/analisis-sarima-penumpang):** Seasonal ARIMA time-series decomposition and multi-horizon forecasting in R.
-- **[Random Forest Rice Production 2025](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025):** Ensemble learning and feature importance modeling for Indonesian agricultural output.
-- **[Inferential Study Habits & Monte Carlo](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar):** Hypothesis testing and Monte Carlo simulation on student performance metrics.
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dayonazain-cmd&hide_border=true&background=0D1117&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=10b981&sideLabels=10b981&dates=8b949e" />
+<details>
+<summary><b>More Applied Research & Modeling</b> (click to expand)</summary>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/dayonazain-cmd/dayonazain-cmd/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+| Project | Description | Focus |
+| :--- | :--- | :---: |
+| [**SARIMA Passenger Volume Forecasting**](https://github.com/dayonazain-cmd/analisis-sarima-penumpang) | Seasonal ARIMA time-series decomposition and multi-horizon forecasting | `R` |
+| [**Random Forest Rice Production 2025**](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025) | Ensemble learning and feature importance modeling for Indonesian agricultural output | `Random Forest` |
+| [**Inferential Study Habits & Monte Carlo**](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar) | Hypothesis testing and Monte Carlo simulation on student performance metrics | `Statistics` |
 
-</div>
+[View all repositories](https://github.com/dayonazain-cmd?tab=repositories)
+
+</details>
 
 ---
 
+## Let's Connect
+
+Open to **collaboration**, **freelance projects**, and **data science / full-stack opportunities**. Feel free to reach out to discuss NLP, time-series modeling, or building ML-powered web products.
+
 <div align="center">
-  <sub><b>Muhammad Zain</b> · Turning Raw Data into Auditable Decisions</sub>
+
+<br/>
+
+<sub><b>Muhammad Zain</b> · Turning Raw Data into Auditable Decisions</sub>
+
 </div>
+
+<!--
+OPTIONAL: Contribution snake.
+Uncomment the line below ONLY after the Snake GitHub Action has run
+successfully and the "output" branch exists in your profile repository.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dayonazain-cmd/dayonazain-cmd/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</div>
+-->
