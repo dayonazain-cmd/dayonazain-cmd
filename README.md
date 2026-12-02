@@ -1,15 +1,21 @@
 <div align="center">
 
+<br/>
+
+# Muhammad Zain
+
+**Full Stack Developer · Data Science & AI Engineering**
+
 <a href="https://github.com/dayonazain-cmd">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=2800&pause=800&color=10B981&center=true&vCenter=true&width=680&lines=Hey,+I'm+Muhammad+Zain;Full+Stack+Web+Developer;Data+Science+Enthusiast;Turning+Data+into+Decisions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Building+End-to-End+Machine+Learning+Pipelines;Natural+Language+Processing+%26+Explainable+AI;Quantitative+Time-Series+%26+Portfolio+Analytics;Production-Ready+Web+Applications" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dayonazain-cmd&label=Profile+Views&color=10b981&style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Data%20Science%20%26%20Web-10b981?style=for-the-badge)
-![Based in](https://img.shields.io/badge/Based%20in-Indonesia-10b981?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=dayonazain-cmd&label=PROFILE+VIEWS&color=059669&style=flat-square)
+![Focus](https://img.shields.io/badge/FOCUS-DATA%20SCIENCE%20%26%20WEB-059669?style=flat-square)
+![Location](https://img.shields.io/badge/BASED%20IN-INDONESIA-0D1117?style=flat-square&labelColor=059669)
+![Availability](https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-0D1117?style=flat-square&labelColor=059669)
 
 <br/><br/>
 
@@ -25,28 +31,43 @@
 
 ## About Me
 
-I enjoy the entire lifecycle of a project — from a messy CSV file to a polished dashboard. Most of my work sits at the intersection of **statistical rigor** and **product thinking**: models are only useful if they actually ship and people use them. I'm particularly drawn to **NLP & Explainable AI**, **time-series forecasting**, **portfolio optimization**, and **interactive dashboards**.
+I engineer solutions across the entire data product lifecycle — transforming raw, unstructured datasets into calibrated models and production-ready web platforms. My work bridges **statistical rigor** and **software engineering**: predictive models only create real impact when they are transparent, reproducible, and deployed for end users.
 
-| | |
-| :--- | :--- |
-| **Role** | Full Stack Developer × Data Science Student |
-| **Currently** | Building end-to-end ML pipelines & scalable web platforms |
-| **Learning** | Advanced ML architectures, C++ fundamentals, cloud deployment |
-| **Reading** | "Designing Data-Intensive Applications" |
-| **Fun Fact** | I debug code better at 2am than at 2pm |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Core Focus</h3>
+      <ul>
+        <li><b>Applied NLP & Explainable AI:</b> Aspect-based sentiment modeling, feature attribution, and leakage-free validation.</li>
+        <li><b>Quantitative & Time-Series Modeling:</b> Volatility forecasting (GARCH), SARIMA, and portfolio optimization.</li>
+        <li><b>Full-Stack ML Deployment:</b> Containerized REST APIs with FastAPI, Docker, and interactive web dashboards.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Current Snapshot</h3>
+      <ul>
+        <li><b>Role:</b> Full Stack Developer & Data Science Student</li>
+        <li><b>Building:</b> End-to-end ML pipelines & cloud web observatories</li>
+        <li><b>Exploring:</b> Advanced ML architectures, C++ systems, and MLOps</li>
+        <li><b>Reading:</b> <i>Designing Data-Intensive Applications</i></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack & Engineering Ecosystem
 
 <div align="center">
 
-| Category | Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Frontend & Web** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **Data Science** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-15AABF?style=for-the-badge&logo=xgboost&logoColor=white) ![Statsmodels](https://img.shields.io/badge/Statsmodels-4C72B0?style=for-the-badge) |
-| **Tools & Env** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C) ![R](https://img.shields.io/badge/R-0D1117?style=for-the-badge&logo=r&logoColor=276DC3) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E) |
+| **Data Science & ML** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-0D1117?style=for-the-badge&logo=xgboost&logoColor=15AABF) ![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=150458) ![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF) ![Statsmodels](https://img.shields.io/badge/Statsmodels-0D1117?style=for-the-badge&logo=python&logoColor=4C72B0) |
+| **Backend & Database** | ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1) |
+| **Frontend & Viz** | ![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF) ![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) ![Plotly](https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=3F4F75) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032) ![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626) ![VSCode](https://img.shields.io/badge/VSCode-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC) |
 
 </div>
 
@@ -54,31 +75,26 @@ I enjoy the entire lifecycle of a project — from a messy CSV file to a polishe
 
 ## Featured Projects
 
-### 1. [Javan Rhino Sentiment Observatory](https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory)
-> An end-to-end Conservation NLP and Explainable AI platform analyzing public discourse surrounding Javan Rhino conservation in Ujung Kulon National Park.
--   **Key Features:** Aspect-Based Sentiment Analysis (ABSA), token-level Explainable AI (XAI) attribution, leakage-free Nested Cross-Validation benchmarks, and automated unit testing.
--   **Tech Stack:** Python, FastAPI, Scikit-Learn, Docker, HTML5/CSS3/JS.
--   **[View Live Observatory](https://javan-rhino-sentiment-observatory.onrender.com)**
+### 01. [Javan Rhino Sentiment Observatory](https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory)
+> End-to-end Conservation NLP & Explainable AI platform transforming unstructured public discourse on Ujung Kulon National Park into auditable policy intelligence.
+- **Architecture & Highlights:** Aspect-Based Sentiment Analysis (ABSA), token-level XAI feature attribution, leakage-free Nested Cross-Validation benchmarks, and automated test coverage.
+- **Stack:** `Python` `FastAPI` `Scikit-Learn` `Docker` `HTML5/CSS3/JS`
+- **Deployment:** **[Launch Live Observatory](https://javan-rhino-sentiment-observatory.onrender.com)**
 
-### 2. [Indonesia Multi-Asset Market Analytics](https://github.com/dayonazain-cmd/indonesia-financial-timeseries)
-> An end-to-end Data Science project analyzing Indonesia and global financial markets (2010-2026).
--   **Key Features:** Data auditing, Machine Learning (XGBoost) for market direction, GARCH volatility modeling, and Markowitz Portfolio Optimization.
--   **Tech Stack:** Python, XGBoost, Statsmodels, Plotly, Streamlit.
--   **[View Live Dashboard](https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app)**
+### 02. [Indonesia Multi-Asset Market Analytics](https://github.com/dayonazain-cmd/indonesia-financial-timeseries)
+> Quantitative financial research and interactive analytics suite covering Indonesian and global multi-asset markets (2010–2026).
+- **Architecture & Highlights:** Automated data auditing, XGBoost directional classification, GARCH volatility modeling, and Markowitz Mean-Variance Portfolio Optimization.
+- **Stack:** `Python` `XGBoost` `Statsmodels` `Plotly` `Streamlit`
+- **Deployment:** **[Launch Live Dashboard](https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app)**
 
-### 3. [C++ Fundamentals](https://github.com/dayonazain-cmd/cpp-fundamentals)
-> A comprehensive collection of C++ learning materials from basic to advanced levels.
--   **Key Features:** 14 organized folders covering Variables, Loops, Functions, Pointers, OOP, STL, and Mini Projects. Includes commented code for easy learning.
--   **Tech Stack:** C++, Git.
+### 03. [C++ Fundamentals & Systems Curriculum](https://github.com/dayonazain-cmd/cpp-fundamentals)
+> Structured C++ engineering repository spanning core memory management, pointers, OOP, Standard Template Library (STL), and modular mini-projects across 14 documented modules.
+- **Stack:** `C++` `Git`
 
-### 4. [Time Series Forecasting: SARIMA Penumpang](https://github.com/dayonazain-cmd/analisis-sarima-penumpang)
-> Forecasting passenger volume using Seasonal ARIMA in R. Analyzes seasonal trends and provides accurate time-series predictions.
-
-### 5. [Machine Learning: Random Forest Padi 2025](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025)
-> Predictive modeling of rice production in Indonesia. Utilizes ensemble learning to identify key agricultural factors.
-
-### 6. [Statistical Analysis: Kebiasaan Belajar](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar)
-> Hypothesis testing and Monte Carlo simulation on student study habits. Focuses on rigorous inferential statistics.
+### 04. [Additional Applied Research & Modeling](https://github.com/dayonazain-cmd?tab=repositories)
+- **[SARIMA Passenger Volume Forecasting](https://github.com/dayonazain-cmd/analisis-sarima-penumpang):** Seasonal ARIMA time-series decomposition and multi-horizon forecasting in R.
+- **[Random Forest Rice Production 2025](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025):** Ensemble learning and feature importance modeling for Indonesian agricultural output.
+- **[Inferential Study Habits & Monte Carlo](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar):** Hypothesis testing and Monte Carlo simulation on student performance metrics.
 
 ---
 
@@ -86,21 +102,16 @@ I enjoy the entire lifecycle of a project — from a messy CSV file to a polishe
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dayonazain-cmd&bg_color=0D1117&color=10b981&line=10b981&point=FFFFFF&hide_border=true&area=true&custom_title=Contribution+Activity" width="100%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dayonazain-cmd&hide_border=true&background=0D1117&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=10b981&sideLabels=10b981&dates=8b949e" />
 
-<br/><br/>
+<br/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dayonazain-cmd&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayonazain-cmd&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=10b981&text_color=c9d1d9&langs_count=8" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dayonazain-cmd&theme=radical&hide_border=true&background=0D1117&ring=10b981&fire=10b981&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=10b981&sideLabels=10b981" />
+<img src="https://raw.githubusercontent.com/dayonazain-cmd/dayonazain-cmd/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 </div>
 
 ---
 
 <div align="center">
-  <i>"Data is the new oil, but it needs to be refined to be valuable."</i>
+  <sub><b>Muhammad Zain</b> · Turning Raw Data into Auditable Decisions</sub>
 </div>
