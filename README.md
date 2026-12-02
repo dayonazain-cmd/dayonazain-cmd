@@ -25,7 +25,7 @@
 
 ## About Me
 
-I enjoy the entire lifecycle of a project — from a messy CSV file to a polished dashboard. Most of my work sits at the intersection of **statistical rigor** and **product thinking**: models are only useful if they actually ship and people use them. I'm particularly drawn to **time-series forecasting**, **portfolio optimization**, and **interactive dashboards**.
+I enjoy the entire lifecycle of a project — from a messy CSV file to a polished dashboard. Most of my work sits at the intersection of **statistical rigor** and **product thinking**: models are only useful if they actually ship and people use them. I'm particularly drawn to **NLP & Explainable AI**, **time-series forecasting**, **portfolio optimization**, and **interactive dashboards**.
 
 | | |
 | :--- | :--- |
@@ -44,9 +44,9 @@ I enjoy the entire lifecycle of a project — from a messy CSV file to a polishe
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Frontend & Web** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| **Frontend & Web** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
 | **Data Science** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-15AABF?style=for-the-badge&logo=xgboost&logoColor=white) ![Statsmodels](https://img.shields.io/badge/Statsmodels-4C72B0?style=for-the-badge) |
-| **Tools & Env** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+| **Tools & Env** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
 
 </div>
 
@@ -54,24 +54,30 @@ I enjoy the entire lifecycle of a project — from a messy CSV file to a polishe
 
 ## Featured Projects
 
-### 1. [Indonesia Multi-Asset Market Analytics](https://github.com/dayonazain-cmd/indonesia-financial-timeseries)
+### 1. [Javan Rhino Sentiment Observatory](https://github.com/dayonazain-cmd/javan-rhino-sentiment-observatory)
+> An end-to-end Conservation NLP and Explainable AI platform analyzing public discourse surrounding Javan Rhino conservation in Ujung Kulon National Park.
+-   **Key Features:** Aspect-Based Sentiment Analysis (ABSA), token-level Explainable AI (XAI) attribution, leakage-free Nested Cross-Validation benchmarks, and automated unit testing.
+-   **Tech Stack:** Python, FastAPI, Scikit-Learn, Docker, HTML5/CSS3/JS.
+-   **[View Live Observatory](https://javan-rhino-sentiment-observatory.onrender.com)**
+
+### 2. [Indonesia Multi-Asset Market Analytics](https://github.com/dayonazain-cmd/indonesia-financial-timeseries)
 > An end-to-end Data Science project analyzing Indonesia and global financial markets (2010-2026).
-*   **Key Features:** Data auditing, Machine Learning (XGBoost) for market direction, GARCH volatility modeling, and Markowitz Portfolio Optimization.
-*   **Tech Stack:** Python, XGBoost, Statsmodels, Plotly, Streamlit.
-*   **[View Live Dashboard](https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app)**
+-   **Key Features:** Data auditing, Machine Learning (XGBoost) for market direction, GARCH volatility modeling, and Markowitz Portfolio Optimization.
+-   **Tech Stack:** Python, XGBoost, Statsmodels, Plotly, Streamlit.
+-   **[View Live Dashboard](https://indonesia-financial-timeseries-mgu2o4muzttrslg9zaitjf.streamlit.app)**
 
-### 2. [C++ Fundamentals](https://github.com/dayonazain-cmd/cpp-fundamentals)
+### 3. [C++ Fundamentals](https://github.com/dayonazain-cmd/cpp-fundamentals)
 > A comprehensive collection of C++ learning materials from basic to advanced levels.
-*   **Key Features:** 14 organized folders covering Variables, Loops, Functions, Pointers, OOP, STL, and Mini Projects. Includes commented code for easy learning.
-*   **Tech Stack:** C++, Git.
+-   **Key Features:** 14 organized folders covering Variables, Loops, Functions, Pointers, OOP, STL, and Mini Projects. Includes commented code for easy learning.
+-   **Tech Stack:** C++, Git.
 
-### 3. [Time Series Forecasting: SARIMA Penumpang](https://github.com/dayonazain-cmd/analisis-sarima-penumpang)
+### 4. [Time Series Forecasting: SARIMA Penumpang](https://github.com/dayonazain-cmd/analisis-sarima-penumpang)
 > Forecasting passenger volume using Seasonal ARIMA in R. Analyzes seasonal trends and provides accurate time-series predictions.
 
-### 4. [Machine Learning: Random Forest Padi 2025](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025)
+### 5. [Machine Learning: Random Forest Padi 2025](https://github.com/dayonazain-cmd/analisis-random-forest-padi-2025)
 > Predictive modeling of rice production in Indonesia. Utilizes ensemble learning to identify key agricultural factors.
 
-### 5. [Statistical Analysis: Kebiasaan Belajar](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar)
+### 6. [Statistical Analysis: Kebiasaan Belajar](https://github.com/dayonazain-cmd/analisis-inferensial-kebiasaan-belajar)
 > Hypothesis testing and Monte Carlo simulation on student study habits. Focuses on rigorous inferential statistics.
 
 ---
